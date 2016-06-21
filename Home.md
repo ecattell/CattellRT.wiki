@@ -1,14 +1,14 @@
-## Cameras
+# Cameras
 ### Camera
 Primary camera class. Generates rays.
 
 
-## ImagePlanes
+# ImagePlanes
 ### ImagePlane
 Represents the image plane
 
 
-## ImageUtil
+# ImageUtil
 Image processing utility functions
 ### Bmp
 Bmp importer
@@ -24,7 +24,7 @@ Data structure used to hold textures as Image3ub's. Prevents the same image from
 Exports Image3ub's as Tiff files.
 
 
-## Lights
+# Lights
 ### Light
 Abstract class used to represent a light.
 ### AmbientLight
@@ -33,12 +33,12 @@ Abstract class used to represent a light.
 ### PointLight
 
 
-## Materials
+# Materials
 ### Material
 Basic material class which has ambient color, diffuse color, specular color, reflectance color, radiosity color, a float determining shininess.
 
 
-## MathUtil
+# MathUtil
 Math utility functions
 ### Matrix4f
 4x4 float matrix. Contains various helper functions.
@@ -52,29 +52,29 @@ Misc helper library.
 2 float vector
 
 
-## Objects
+# Objects
 ### SceneObject
 Represents an object in a scene. Contains a material, shape, and transformation matrix.
 
 
-## Ray
+# Ray
 ### Intersection
 Represents an intersection. Keeps track of the collision location, surface normal, ray t-value, material, and uv coordinates.
 ### Ray
 Represents a ray as a parametric line.
 
 
-## Scene
+# Scene
 ### Scene
 Constructs and renders the scene.
 
 
-## Sequence
+# Sequence
 ### Sequence
 Renderable multi-frame sequence. 
 
 
-## Shapes
+# Shapes
 Shapes represent any entities that can be hit by a ray.
 ### Shape
 Abstract class inherited by other shapes.
@@ -82,6 +82,6 @@ Abstract class inherited by other shapes.
 ### Triangle
 
 
-## Transform
+# Transform
 ### Transform
 Transform stack.
